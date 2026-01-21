@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Rasu Design</title>
+    <link rel="stylesheet" href="service.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="header">
+        <a href="../index.html" class="logo"><img src="../Logo.png" alt="Rasu Design Logo"></a>
+        <nav class="navbar">
+            <a href="../index.html">Home</a>
+            <a href="../about/about.html">About-Us</a>
+            <a href="#">Projects</a>
+        </nav>
+        <a href="../Contact-Us/contactus.html" class="contact">Contact-Me</a>
+        <div class="menu-icon" id="menu-icon">
+  <i class="fa-solid fa-bars"></i>
+</div>
+    </header>
+
+    <section class="services-page">
+        <div class="services-header">
+            <h1>Our <span>Services</span></h1>
+            <p>We deliver excellence in every detail — from design to visualization.</p>
+        </div>
+
+        
+        <div class="service-box">
+            <div class="service-image">
+                <img src="pic (4).jpg" alt="Interior Design">
+            </div>
+            <div class="service-content">
+                <h2>Interior & Exterior <span>Design</span></h2>
+                <p>
+                    At <span>Rasu Design Studio</span>, we believe every space tells a story. 
+                    Our interior and exterior design services combine creativity, comfort, and functionality — transforming 
+                    ordinary spaces into inspiring environments. From residential homes to commercial spaces, 
+                    we design interiors that reflect your style and identity.
+                </p>
+            </div>
+        </div>
+
+       
+        <div class="service-box reverse">
+            <div class="service-content">
+                <h2>Architecture <span>Design</span></h2>
+                <p>
+                    Our <span>architectural designs </span> are built on creativity, precision, and innovation. 
+                    We create timeless structures that balance beauty, function, and sustainability. 
+                    Every project begins with a clear vision — shaped by passion and expertise — 
+                    and ends with architectural spaces that inspire and stand the test of time.
+                </p>
+            </div>
+            <div class="service-image-1">
+                <img src="pic (2).jpg" alt="Architecture Design">
+            </div>
+        </div>
+
+        <div class="service-box">
+            <div class="service-image">
+                <img src="3D.jpg" alt="3D Visualization">
+            </div>
+            <div class="service-content">
+                <h2>3D <span>Visualization</span></h2>
+                <p>
+                    Our <span>3D visualization</span>  brings your ideas to life with realistic detail. 
+                    Using advanced rendering, lighting, and textures, 
+                    we help clients visualize their projects before construction begins. 
+                    This process ensures clarity, confidence, and creativity at every stage of design.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="social">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <ul class="list">
+            <li><a href="../FAQ/FAQ.html">FAQ</a></li>
+            <li><a href="../about/about.html">About-Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="../Contact-Us/contactus.html">Contact-Us</a></li>
+        </ul>
+        <p class="copyright">© Rasu Design | 2025 All Rights Reserved</p>
+    </footer>
+
+        <script>
+const menuIcon = document.getElementById('menu-icon');
+const navbar = document.querySelector('.navbar');
+
+menuIcon.addEventListener('click', () => {
+  navbar.classList.toggle('active');
+  menuIcon.classList.toggle('open');
+});
+</script>
+</body>
+</html>

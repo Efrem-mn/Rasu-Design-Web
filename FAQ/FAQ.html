@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | Rasu Design</title>
+  <link rel="stylesheet" href="FAQ.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="header">
+    <a href="../index.html" class="logo"><img src="../Logo.png" alt="Rasu Design Logo"></a>
+    <nav class="navbar">
+      <a href="../index.html">Home</a>
+      <a href="../Services/service.html">Services</a>
+      <a href="../about/about.html">About-Us</a>
+      <a href="#">Projects</a>
+    </nav>
+    <a href="../Contact-Us/contactus.html" class="contact active">Contact-Us</a>
+    <div class="menu-icon" id="menu-icon">
+  <i class="fa-solid fa-bars"></i>
+</div>
+  </header>
+
+  <section class="faq-section">
+    <div class="faq-container">
+      <h2>Frequently Asked <span>Questions</span></h2>
+      <p class="intro">
+        Have a question about our architecture, interior design, or 3D visualization services?  
+        Here are some of the most common questions we receive at <span>Rasu Design </span>.
+      </p>
+
+      <div class="faq-box">
+        <div class="faq-item">
+          <button class="faq-question">
+            What services does Rasu Design Studio provide?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>We specialize in architecture, interior design, and 3D visualization. From residential to commercial projects, we deliver creative, functional, and high-quality designs tailored to your needs.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does a typical project take?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Project duration depends on size and complexity. Small-scale designs may take a few weeks, while large architectural projects can take several months. We always keep clients informed through every stage.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I request only 3D visualization services?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! We offer standalone 3D visualization services for architects, designers, and clients who want realistic renders of their designs before construction begins.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you handle both residential and commercial projects?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Our team designs both residential and commercial spaces with the same level of creativity, technical skill, and attention to detail.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How can I get started with a project?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>You can reach out through our <a href="../Contact-Us/contactus.html">Contact Us</a> page or call us directly. We'll schedule a consultation to discuss your vision and start bringing your ideas to life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+    <ul class="list">
+      <li><a href="../about/about.html">About-Us</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="../Contact-Us/contactus.html">Contact-Us</a></li>
+    </ul>
+    <p class="copyright">© Rasu Design | 2025 All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const questions = document.querySelectorAll('.faq-question');
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        const parent = q.parentNode;
+        parent.classList.toggle('active');
+      });
+    });
+const menuIcon = document.getElementById('menu-icon');
+const navbar = document.querySelector('.navbar');
+
+menuIcon.addEventListener('click', () => {
+  navbar.classList.toggle('active');
+  menuIcon.classList.toggle('open');
+});
+
+  </script>
+
+</body>
+</html>

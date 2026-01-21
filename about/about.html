@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Rasu Design</title>
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="header">
+        <a href="../index.html" class="logo"><img src="../Logo.png"></a>
+
+        <nav class="navbar">
+            <a href="../index.html" class="active">Home</a>
+            <a href="../Services/service.html">Services</a>
+            <a href="#">Projects</a>
+        </nav>
+        <a href="../Contact-Us/contactus.html" class="contact">Contact-Me</a>
+         <div class="menu-icon" id="menu-icon">
+  <i class="fa-solid fa-bars"></i>
+</div>
+    </header>
+<div class="about-image">
+                <img src="im (7).png" alt="About Rasu Design">
+            
+    <section class="about">
+        <div class="about-container">
+            
+            <div class="about-content">
+                <h2 class="heading">About <br> <span>Rasu Design</span></h2></div>
+                <p>
+                    Welcome to <span>Rasu Design Studio</span> — where creativity meets purpose.
+                    We are a forward-thinking architectural and design firm dedicated to shaping spaces that tell stories. 
+                    Our team blends innovation, craftsmanship, and functionality to create environments that inspire, 
+                    endure, and elevate everyday life. <br>
+            <br>
+                    From architecture and interior design to 3D visualization, our mission is to turn your vision into a 
+                    lasting reality. We believe that great design isn’t just about structures — it’s about experiences, 
+                    emotion, and harmony between people and space. <br>
+                
+              <br>
+                    Every project begins with understanding your goals, your lifestyle, and your story. 
+                    Through collaboration and precision, we deliver designs that reflect modern aesthetics, 
+                    sustainability, and timeless appeal.
+               </p>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <h3>5+</h3>
+                        <p>Years of Experience</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>100+</h3>
+                        <p>Completed Projects</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>3+</h3>
+                        <p>Core Services</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="social">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <ul class="list">
+            <li><a href="../FAQ/FAQ.html">FAQ</a></li>
+            <li><a href="../about/about.html">About-Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="../Contact-Us/contactus.html">Contact-Us</a></li>
+        </ul>
+        <p class="copyright">© Rasu Design | 2025 All Rights Reserved</p>
+    </footer>
+
+    <script>
+const menuIcon = document.getElementById('menu-icon');
+const navbar = document.querySelector('.navbar');
+
+menuIcon.addEventListener('click', () => {
+  navbar.classList.toggle('active');
+  menuIcon.classList.toggle('open');
+});
+</script>
+</body>
+</html>
